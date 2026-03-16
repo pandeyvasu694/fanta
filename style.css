@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:sans-serif
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    background-color: orangered;
+}
+nav{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    padding: 0vw 10vw;
+    z-index: 99;
+}
+
+nav a, i{
+    font-size: 1vw;
+    text-decoration: none;
+    color: #fff;
+}
+
+.cntr-nav{
+    display: flex;
+    gap: 3vw;
+}
+
+nav i{
+    font-size: 1.5vw;
+}
+
+.one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 94, 0));
+}
+
+.one h1{
+    font-size: 25vw;
+    font-family: Product Sans B;
+    color: #fff;
+}
+
+#fanta{
+    position: absolute;
+    width: 40%;
+    z-index: 2;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+}
+
+#orange-cut{
+    position: absolute;
+    top: 10%;
+    left: 32%;
+    width: 15%;
+    z-index: 1;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+#orange{
+    position: absolute;
+    width: 20%;
+    z-index: 3;
+    top: 55%;
+    right: 30%;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+#leaf{
+    top: 10%;
+    left: 0%;
+    transform: rotate(60deg);
+    position: absolute;
+    width: 18%;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+#leaf2{
+    top: 70%;
+    left: 80%;
+    transform: rotate(-90deg);
+    position: absolute;
+    width: 12%;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+#leaf3{
+    position: absolute;
+    width: 20%;
+    top: 10%;
+    right: 0%;
+}
+
+.two{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background:#4d231c ;
+}
+
+.lft-two, .rght-two{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+}
+
+.lft-two svg{
+    margin-top: 50vh;
+    width: 90%;
+    transform: rotateX(50deg);
+}
+
+.rght-two h1{
+    color: #fff;
+    font-size: 5vw;
+}
+
+.rght-two p{
+    font-size: 1vw;
+    color: #fff;
+    width: 80%;
+}
+
+.three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5vw;
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 94, 0));
+}
+
+.card{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2vh;
+    width: 25vw;
+    height: 70vh;
+    margin-top: 10vh;
+    border-radius: 20px;
+    background-color: #fff;
+}
+
+.card h1{
+    margin-top: 48vh;
+    font-size: 3vw;
+    z-index: 1;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: #66020f;
+}
+
+.card button{
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    color: #fff;
+    background-color: rgb(255, 149, 0);
+    padding: 1vw 2vw;
+}
+
+#cocacola{
+    top: -10%;
+    position: absolute;
+    width: 55%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+#pepsi{
+    top: -15%;
+    position: absolute;
+    width: 85%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+
+}
+
+.lemon{
+    top: -38%;
+    position: absolute;
+    left: 50%;
+    width: 22vw;
+    transform: translate(-50%, 0%);
+    transition: all cubic-bezier(0.19, 1, 0.22, 1)0.5s;
+}
+
+@media (max-width: 767px) {
+
+    nav {
+        padding: 0 6vw;
+    }
+    nav a, nav i {
+        font-size: 4vw;
+    }
+    .cntr-nav {
+        display: none;
+    }
+    nav i {
+        font-size: 6vw;
+    }
+
+    /* ── Hero ── */
+    .one h1 {
+        font-size: 28vw;
+    }
+    #fanta {
+        width: 75%;
+    }
+    #orange-cut {
+        width: 24%;
+        left: 6%;
+        top: 12%;
+    }
+    #orange {
+        width: 30%;
+        right: 4%;
+        top: 58%;
+    }
+    #leaf {
+        width: 28%;
+    }
+    #leaf2 {
+        width: 20%;
+        left: 72%;
+    }
+    #leaf3 {
+        width: 30%;
+    }
+
+    .two {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 80px 0 40px;
+    }
+    .lft-two {
+        display: none;
+    }
+    .rght-two {
+        width: 100%;
+        padding: 0 8vw;
+        gap: 3vh;
+    }
+    .rght-two h1 {
+        font-size: 9vw;
+    }
+    .rght-two p {
+        font-size: 3.8vw;
+        width: 100%;
+        line-height: 1.65;
+    }
+
+    .three {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 80px 6vw 60px;
+        gap: 80px;
+    }
+    .card {
+        width: 78vw;
+        height: 55vw;
+        min-height: 220px;
+        margin-top: 60px;
+    }
+    .card h1 {
+        margin-top: 36vw;
+        font-size: 6vw;
+    }
+    .card button {
+        font-size: 3.5vw;
+        padding: 2.5vw 6vw;
+    }
+    .lemon {
+        width: 50vw;
+        top: -30%;
+    }
+    #cocacola {
+        width: 48%;
+        top: -16%;
+    }
+    #pepsi {
+        width: 76%;
+        top: -20%;
+    }
+}
